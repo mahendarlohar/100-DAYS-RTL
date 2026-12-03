@@ -1,8 +1,9 @@
+`timescale 1ns / 1ps
 
 module decoder_2to4 (
     input A, B,
     output reg [3:0] Y
-);
+    );
 
 always @(*) begin
     case ({A, B})
