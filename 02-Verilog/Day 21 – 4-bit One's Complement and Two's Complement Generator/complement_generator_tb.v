@@ -1,4 +1,4 @@
-module tb_complement_generator;
+module complement_generator_tb;
 
     reg  [3:0] A;
     wire [3:0] ones_comp;
