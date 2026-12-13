@@ -16,7 +16,7 @@ module bcd_to_excess3 (
             4'd8: excess3 = 4'b1011;
             4'd9: excess3 = 4'b1100;
 
-            default: excess3 = 4'bxxxx;
+            default: excess3 = 4'b0000;
         endcase
     end
 
