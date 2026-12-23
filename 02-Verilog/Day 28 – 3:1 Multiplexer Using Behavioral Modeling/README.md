@@ -1,4 +1,4 @@
-## Aim
+## Objective
 To design and simulate a 3:1 Multiplexer using Behavioral Modeling in Verilog.
 
 ## Description
